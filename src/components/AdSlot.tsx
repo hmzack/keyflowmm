@@ -5,7 +5,7 @@ import React, { useEffect, useRef } from 'react';
  * once your site is approved in Google AdSense.
  * While empty, AdSlot renders nothing visible so AdSense reviewers never flag empty placeholder boxes.
  */
-export const ADSENSE_CLIENT_ID = '';
+export const ADSENSE_CLIENT_ID = 'ca-pub-7313587757935318';
 
 export const ADSENSE_SLOTS = {
   leaderboard: '',
