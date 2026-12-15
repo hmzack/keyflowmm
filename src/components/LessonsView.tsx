@@ -19,6 +19,7 @@ interface LessonsViewProps {
   settings: TypingSettings;
   onUpdateSettings: (patch: Partial<TypingSettings>) => void;
   lessonProgress: Record<string, LessonProgress>;
+  initialModuleId?: number;
   onRecordLessonResult: (
     lesson: LessonItem,
     result: SessionResult,
@@ -31,9 +32,14 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
   settings,
   onUpdateSettings,
   lessonProgress,
+  initialModuleId = 1,
   onRecordLessonResult,
 }) => {
-  const [selectedModuleId, setSelectedModuleId] = useState<number>(1);
+  const [selectedModuleId, setSelectedModuleId] = useState<number>(initialModuleId);
+
+  React.useEffect(() => {
+    setSelectedModuleId(initialModuleId);
+  }, [initialModuleId]);
   const [activeLesson, setActiveLesson] = useState<LessonItem | null>(null);
   const [runKey, setRunKey] = useState(0);
   const [lastResult, setLastResult] = useState<SessionResult | null>(null);

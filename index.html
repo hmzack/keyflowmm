@@ -3,10 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>KeyFlowMM — Typing Tutor &amp; Speed Test</title>
+    <title>KeyFlowMM — Myanmar Typing Tutor &amp; English Speed Test (WPM)</title>
     <meta
       name="description"
-      content="Free, zero-lag English QWERTY and Myanmar Unicode typing tutor & speed test with structured lessons, interactive finger-guide keyboard, adaptive weak-key drills, and WPM analytics."
+      content="Free Myanmar Typing Tutor, Myanmar Tutor & English QWERTY speed test. Practice Myanmar3 Unicode (မြန်မာ လက်ကွက် လေ့ကျင့်), structured touch-typing lessons, finger-guide keyboard, weak-key drills, and live WPM charts with zero lag."
+    />
+    <meta
+      name="keywords"
+      content="Myanmar Typing, Myanmar Tutor, Myanmar Typing Tutor, Myanmar Unicode typing, Myanmar3 keyboard practice, မြန်မာ လက်ကွက်, မြန်မာ ယူနီကုဒ် လက်ကွက်, typing speed test, WPM test, touch typing lessons, KeyFlowMM"
     />
     <meta name="theme-color" content="#0f172a" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -17,19 +21,25 @@
       crossorigin="anonymous"
     ></script>
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="KeyFlowMM" />
     <meta property="og:url" content="https://keyflowmm.com/" />
-    <meta property="og:title" content="KeyFlowMM — Typing Tutor & Speed Test" />
-    <link rel="canonical" href="https://keyflowmm.com/" />
+    <meta property="og:title" content="KeyFlowMM — Myanmar Typing Tutor & Speed Test" />
     <meta
       property="og:description"
-      content="Master English QWERTY & Myanmar Unicode touch typing with structured lessons, interactive finger guides, weak-key drills, and live WPM charts."
+      content="Master Myanmar Typing (Myanmar3 Unicode) and English QWERTY with structured lessons, interactive finger guides, weak-key drills, and live WPM charts."
     />
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="KeyFlowMM — Typing Tutor & Speed Test" />
+    <meta property="og:image" content="https://keyflowmm.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="KeyFlowMM — Myanmar Typing Tutor & Speed Test" />
+    <link rel="canonical" href="https://keyflowmm.com/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="KeyFlowMM — Myanmar Typing Tutor & Speed Test" />
     <meta
       name="twitter:description"
-      content="Master English QWERTY & Myanmar Unicode touch typing with zero input lag."
+      content="Free Myanmar Typing Tutor & English QWERTY speed test with interactive finger guides and zero input lag."
     />
+    <meta name="twitter:image" content="https://keyflowmm.com/og-image.png" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -40,17 +50,68 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "KeyFlowMM — Typing Tutor & Speed Test",
-        "url": "https://keyflowmm.com/",
-        "applicationCategory": "EducationalApplication",
-        "operatingSystem": "Any",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "description": "Free client-side English QWERTY and Myanmar Unicode (Myanmar3) typing tutor and WPM speed test with structured lessons, interactive finger-guide keyboard, weak-key drills, and heatmap analytics."
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "KeyFlowMM — Myanmar Typing Tutor & Speed Test",
+            "alternateName": ["KeyFlowMM", "Myanmar Typing Tutor", "Myanmar Tutor"],
+            "url": "https://keyflowmm.com/",
+            "inLanguage": ["en", "my"],
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Any",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "description": "Free client-side Myanmar Typing Tutor and English QWERTY WPM speed test with structured lessons, interactive finger-guide keyboard, Myanmar3 Unicode drills, weak-key trainer, and heatmap analytics."
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Do I need to install a Myanmar keyboard to practice Myanmar Typing?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. KeyFlowMM includes a built-in Myanmar3 Unicode layout mapper so you can practice Myanmar typing immediately on any standard US QWERTY keyboard while following on-screen keycap hints, or use your OS Myanmar3/Pyidaungsu IME directly."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is a good typing speed (WPM) to aim for?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The average casual typist types around 35 to 45 WPM. Reaching 60+ WPM with 96%+ accuracy is productive for office and study work, while 80 to 100+ WPM is top-tier touch typing."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does the Adaptive Weak-Key Trainer improve speed faster?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The Weak-Key Trainer tracks per-key accuracy and millisecond reaction latency locally in your browser and generates focused drills targeting your slowest and most mistyped letters."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "When should I turn on Stop on Error mode?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Turn on Stop on Error while learning new rows in Structured Lessons (Modules 1-6). It requires pressing Backspace to fix mistakes before advancing so accurate muscle memory forms cleanly."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is my typing data or custom text sent to a server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Never. KeyFlowMM runs 100% client-side in your browser. Your settings, lesson stars, key heatmap, and run history stay privately in localStorage and can be reset anytime."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
   </head>
